@@ -1,9 +1,7 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    bigdecimal (3.3.1)
-    google-protobuf (4.36.2)
-      bigdecimal
+    google-protobuf (4.37.0)
       rake (~> 13.3)
     googleapis-common-protos-types (1.25.0)
       google-protobuf (~> 4.26)
