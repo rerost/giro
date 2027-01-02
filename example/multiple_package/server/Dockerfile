@@ -3,7 +3,7 @@
 FROM ruby:4.1.0-alpine AS builder
 
 # Install minimal build dependencies for native extensions
-RUN apk add --no-cache g++ make
+RUN apk add --no-cache g++ make linux-headers
 
 # Pre-install gems needed to run the server (grpc-tools is a protoc
 # plugin used only by `make protoc`, not at server runtime)
